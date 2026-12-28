@@ -1,0 +1,26 @@
+name: Lean verification
+'on': [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 120
+    env:
+      LEAN_NUM_THREADS: 2
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify distributed files
+        run: sha256sum --check SHA256SUMS
+      - name: Check sources and generated rows
+        run: python3 scripts/audit.py --source-only
+      - uses: leanprover/lean-action@v1
+        with:
+          use-mathlib-cache: 'true'
+          build: 'false'
+      - name: Install bubblewrap
+        run: sudo apt-get update && sudo apt-get install -y bubblewrap
+      - name: Build, audit, replay each proof module and compare the five theorems
+        run: python3 scripts/audit.py --replay --comparator
