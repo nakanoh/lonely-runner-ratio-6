@@ -1,0 +1,3 @@
+PASS k = 2..999, 998 ratio inequalities and 499499 positive comparison steps
+Minimum certified lower-density bound 1894109591 / 1000000000000 at k = 16
+PASS tail comparison for k >= 1000, exponent 6 < 37/5
