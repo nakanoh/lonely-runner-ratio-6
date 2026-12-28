@@ -1,0 +1,2568 @@
+Local verification record for lonely-runner-ratio-6
+2026-12-28 JST
+All timed blocks report measured wall times and can overlap.
+Paths to this scratch toolchain and the Python interpreter have been shortened.
+The separate Challenge contains five intentional statement stubs.
+Only the Solution import graph is certified as a proof.
+
+=== Input identity and local metadata checks. No remote validation ===
+PASS local metadata checks against v0.4 fields, sources, license, scope and Comparator names
+PASS workflow YAML parsed, Apache-2.0 license identical to system reference
+Input FC-scout-batch9-6x9-20261227.zip sha256 6365402f26eec2c4156e76076cb25041f898496e0a41472b6a1d8cb1569e1078
+PASS original input audit/lonely_runner/all_k.md
+PASS original input audit/lonely_runner/certificate.json
+PASS original input audit/lonely_runner/check_prefixes.py
+PASS original input audit/lonely_runner/crosscheck.log
+PASS original input audit/lonely_runner/crosscheck.py
+PASS original input audit/lonely_runner/design.py
+PASS original input audit/lonely_runner/prefixes.json
+PASS original input audit/lonely_runner/prefixes.log
+PASS original input audit/lonely_runner/proof.md
+PASS original input audit/lonely_runner/verification.log
+PASS original input audit/lonely_runner/verify.py
+Checked copied inputs byte for byte.
+
+=== Fresh project build in a separate directory, cached dependencies only ===
+No project build directory. Mathlib dependency cache present.
+LEAN_NUM_THREADS=2 lake --wfail build
+✔ [4563/4587] Built Ratio.Base (1.6s)
+✔ [4567/4587] Built Ratio.IntCheck (594ms)
+✔ [4571/4593] Built Ratio.Rounding (1.7s)
+✔ [4573/4595] Built Ratio.Intervals (411ms)
+✔ [4574/4595] Built Ratio.AnalyticPoly (4.4s)
+✔ [4578/4599] Built Ratio.Schedule (1.7s)
+✔ [4581/4599] Built Ratio.Packed (2.1s)
+✔ [4582/4599] Built Ratio.Rows034 (722ms)
+✔ [4583/4599] Built Ratio.Rows066 (1.0s)
+✔ [4586/4601] Built Ratio.Rows002 (366ms)
+✔ [4591/4603] Built Ratio.Rows098 (974ms)
+✔ [4593/4605] Built Ratio.Rows130 (1.2s)
+✔ [4595/4605] Built Ratio.Rows162 (1.4s)
+✔ [4597/4607] Built Ratio.Rows194 (1.0s)
+✔ [4599/4609] Built Ratio.Rows226 (1.9s)
+✔ [4601/4611] Built Ratio.AnalyticLog (5.9s)
+✔ [4603/4613] Built Ratio.Rows258 (2.4s)
+✔ [4605/4613] Built Ratio.Rows290 (3.0s)
+✔ [4606/4615] Built Ratio.Analytic (2.6s)
+✔ [4609/4617] Built Ratio.Rows322 (3.2s)
+✔ [4611/4619] Built Ratio.Rows354 (3.5s)
+✔ [4613/4621] Built Ratio.Rows386 (3.6s)
+✔ [4615/4623] Built Ratio.Rows418 (4.3s)
+✔ [4617/4625] Built Ratio.Rows450 (4.4s)
+✔ [4619/4627] Built Ratio.Rows482 (4.4s)
+✔ [4621/4629] Built Ratio.Rows514 (5.1s)
+✔ [4623/4631] Built Ratio.Rows546 (5.8s)
+✔ [4625/4631] Built Ratio.Rows578 (5.9s)
+✔ [4627/4635] Built Ratio.Rows610 (6.3s)
+✔ [4629/4637] Built Ratio.Rows642 (6.6s)
+✔ [4631/4639] Built Ratio.Rows674 (7.7s)
+✔ [4633/4641] Built Ratio.Rows706 (8.2s)
+✔ [4635/4643] Built Ratio.Rows738 (8.7s)
+✔ [4637/4645] Built Ratio.Rows770 (9.3s)
+✔ [4639/4647] Built Ratio.Rows802 (10s)
+✔ [4641/4649] Built Ratio.Rows834 (10s)
+✔ [4643/4651] Built Ratio.Rows866 (10s)
+✔ [4645/4657] Built Ratio.Rows898 (11s)
+✔ [4647/4657] Built Ratio.Rows930 (11s)
+✔ [4649/4855] Built Ratio.Rows994 (2.3s)
+✔ [5534/5552] Built Ratio.Bridge (1.4s)
+✔ [5536/5552] Built Ratio.Rows962 (11s)
+✔ [5538/5552] Built Ratio.Finite (270ms)
+✔ [5540/5552] Built Ratio.MeasureIntervals (2.0s)
+✔ [5542/5552] Built Ratio.Sound (1.8s)
+✔ [5544/5552] Built Ratio.MeasureComponents (2.2s)
+✔ [5546/5552] Built Ratio.Measure (2.2s)
+✔ [5548/5552] Built Ratio.Uniform (1.9s)
+✔ [5550/5552] Built Solution (1.8s)
+Build completed successfully (5552 jobs).
+
+real	1m51.732s
+user	3m21.986s
+sys	0m22.054s
+exit status 0
+
+=== Complete local source, arithmetic, axiom and kernel audit ===
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+Python 3.12.16
+fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+python3 scripts/audit.py --replay
+Challenge.lean 53 lines, 2541 bytes, 5 type stubs
+PASS 50 sources, 3032 total lines, 49 proof modules
+PASS module headers, regular files, forbidden tokens, five literal signatures and config
++ python3 scripts/generate_rows.py --check
+PASS (0.09s)
++ python3 audit/lonely_runner/check_prefixes.py
+PASS k = 2..999, 998 ratio inequalities and 499499 positive comparison steps
+Minimum certified lower-density bound 1894109591 / 1000000000000 at k = 16
+PASS tail comparison for k >= 1000, exponent 6 < 37/5
+PASS (0.77s)
++ python3 audit/lonely_runner/crosscheck.py
+PASS independent recurrence with direct power bracketing 499499 steps
+Minimum ending lower bound 1894109697231723 / 1000000000000000000 at k = 16
+PASS (8.91s)
++ python3 audit/lonely_runner/verify.py
+F 1 endpoint >= 46/95
+F 2 endpoint >= 1633/7220
+F 3 endpoint >= 550391/5144250
+F 4 endpoint >= 142104269/6255408000
+F 5 endpoint >= 721/12380495 + 3955929341/4887037500 * u
+ln(10) in 23/10 231/100
+k >= 10^3, B=7, s=1/2, c <= 577/100, K E < 5000/6469, K F5(1) >= 386897271/495219800, gap > 26739446099/3203576886200
+k >= 10^4, B=6, s=1/4, c <= 541/100, K E < 500000/618449, K F5(1) >= 100705507/123804950, gap > 378745098643/76567047522550
+k >= 10^2000, B=0, s=0, c <= 19/4, K E < 100/99, K F5(1) >= 165830/130321, gap > 3385070/12901779
+PASS. Rational certificate only. The general interval argument is in proof.md.
+PASS (0.03s)
++ lake --wfail build
+Build completed successfully (5552 jobs).
+PASS (1.74s)
++ python3 scripts/axioms.py
+Checking Ratio.Analytic (12 declarations)
+'Ratio.analytic6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.analytic7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.power_ge7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.admissible_of_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.delay_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.normalize_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.partial_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.tail_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Ratio.Analytic.0.Ratio.analytic6._proof_1_1' depends on axioms: [propext, Quot.sound]
+'_private.Ratio.Analytic.0.Ratio.analytic7._proof_1_1' depends on axioms: [propext, Quot.sound]
+'_private.Ratio.Analytic.0.Ratio.Analytic.partial_sum_bound._proof_1_1' depends on axioms: [propext, Quot.sound]
+'_private.Ratio.Analytic.0.Ratio.Analytic.partial_sum_bound._proof_1_2' depends on axioms: [propext, Quot.sound]
+Checking Ratio.AnalyticLog (26 declarations)
+'Ratio.Analytic.Parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.delay_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.log_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.loss_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.lower_log_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.lower_log_ten_thousand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.lower_log_thousand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.params6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.params7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.tail_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.upper_log_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.upper_log_ten_thousand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.upper_log_thousand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.Parameters._proof_1' depends on axioms: [propext]
+'Ratio.Analytic.Parameters._proof_2' depends on axioms: [propext]
+'Ratio.Analytic.Parameters._proof_3' depends on axioms: [propext]
+'_private.Ratio.AnalyticLog.0.Ratio.Analytic.loss_bound._simp_1_1' depends on axioms: [propext]
+'_private.Ratio.AnalyticLog.0.Ratio.Analytic.loss_bound._simp_1_2' depends on axioms: [propext]
+'_private.Ratio.AnalyticLog.0.Ratio.Analytic.loss_bound._simp_1_3' depends on axioms: [propext]
+'_private.Ratio.AnalyticLog.0.Ratio.Analytic.loss_bound._simp_1_4' depends on axioms: [propext]
+'_private.Ratio.AnalyticLog.0.Ratio.Analytic.loss_bound._simp_1_5' depends on axioms: [propext]
+'_private.Ratio.AnalyticLog.0.Ratio.Analytic.loss_bound._simp_1_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Ratio.AnalyticLog.0.Ratio.Analytic.loss_bound._simp_1_7' depends on axioms: [propext]
+Checking Ratio.AnalyticPoly (30 declarations)
+'Ratio.Analytic.F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.F₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.F₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.F₃' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.F₄' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.cont₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.cont₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.cont₃' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.cont₄' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.decrement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.delay_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.deriv₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.deriv₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.deriv₃' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.deriv₄' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.deriv₅' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.truncated_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.F._proof_1' depends on axioms: [propext]
+'Ratio.Analytic.F.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.F₁._proof_1' depends on axioms: [propext]
+'Ratio.Analytic.F₁.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.F₂.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.F₃._proof_1' depends on axioms: [propext]
+'Ratio.Analytic.F₃._proof_2' depends on axioms: [propext]
+'Ratio.Analytic.F₃.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Analytic.F₄.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Ratio.Base (2 declarations)
+'Ratio.Admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Admissible._proof_1' depends on axioms: [propext]
+Checking Ratio.Bridge (3 declarations)
+'Ratio.circle_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Ratio.Finite (1 declarations)
+'Ratio.finite_certificate' does not depend on any axioms
+Checking Ratio.IntCheck (10 declarations)
+'Ratio.A' does not depend on any axioms
+'Ratio.B' does not depend on any axioms
+'Ratio.S' does not depend on any axioms
+'Ratio.check' does not depend on any axioms
+'Ratio.run' does not depend on any axioms
+'Ratio.up' does not depend on any axioms
+'Ratio.run._f' does not depend on any axioms
+'Ratio.run._sunfold' does not depend on any axioms
+'Ratio.run._unsafe_rec' does not depend on any axioms
+'Ratio.run.match_1' does not depend on any axioms
+Checking Ratio.Intervals (4 declarations)
+'Ratio.HasRow' does not depend on any axioms
+'Ratio.Rows' does not depend on any axioms
+'Ratio.joinRows' does not depend on any axioms
+'Ratio.singleRow' does not depend on any axioms
+Checking Ratio.Measure (10 declarations)
+'Ratio.positive_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.adjust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.adjusted_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.compare_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.cost_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.speed_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.speed_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.survive_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Ratio.Measure.0.Ratio.positive_density._proof_1_1' depends on axioms: [propext, Quot.sound]
+'Ratio.Removal.adjust._proof_1' depends on axioms: [propext]
+Checking Ratio.MeasureComponents (16 declarations)
+'Ratio.Removal.cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.cells_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.remaining_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.remaining_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.remaining_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.survive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.survive_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.survive_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.survive_eq_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.survive_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.survive_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.survive_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.survive_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.remaining.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.survive.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Ratio.MeasureIntervals (21 declarations)
+'Ratio.Removal.hit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.hit_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.hits_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.period_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.periods_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.periods_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.pulse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.pulse_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.pulse_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.pulse_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.pulse_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.pulse_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.hits.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.left.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Removal.right.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Ratio.MeasureIntervals.0.Ratio.Removal.hits_measurable._simp_1_2' depends on axioms: [propext]
+'_private.Ratio.MeasureIntervals.0.Ratio.Removal.periods_card._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking Ratio.Packed (14 declarations)
+'Ratio.Good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.history_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.history_new' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.history_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.packed_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.Good._proof_1' depends on axioms: [propext]
+'_private.Ratio.Packed.0.Ratio.history_loss._proof_1_1' depends on axioms: [propext, Quot.sound]
+'_private.Ratio.Packed.0.Ratio.packed_step._proof_1_1' depends on axioms: [propext, Quot.sound]
+'_private.Ratio.Packed.0.Ratio.packed_step._proof_1_2' depends on axioms: [propext, Quot.sound]
+'_private.Ratio.Packed.0.Ratio.packed_step._proof_1_3' depends on axioms: [propext, Quot.sound]
+'_private.Ratio.Packed.0.Ratio.packed_step._proof_1_4' depends on axioms: [propext, Quot.sound]
+'_private.Ratio.Packed.0.Ratio.packed_step._proof_1_5' depends on axioms: [propext, Quot.sound]
+'_private.Ratio.Packed.0.Ratio.packed_step._proof_1_6' depends on axioms: [propext, Quot.sound]
+Checking Ratio.Rounding (2 declarations)
+'Ratio.up_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Ratio.Rounding.0.Ratio.up_bound._proof_1_1' depends on axioms: [propext, Quot.sound]
+Checking Ratio.Rows002 (65 declarations)
+'Ratio.group2' does not depend on any axioms
+'Ratio.row10' does not depend on any axioms
+'Ratio.row11' does not depend on any axioms
+'Ratio.row12' does not depend on any axioms
+'Ratio.row13' does not depend on any axioms
+'Ratio.row14' does not depend on any axioms
+'Ratio.row15' does not depend on any axioms
+'Ratio.row16' does not depend on any axioms
+'Ratio.row17' does not depend on any axioms
+'Ratio.row18' does not depend on any axioms
+'Ratio.row19' does not depend on any axioms
+'Ratio.row2' does not depend on any axioms
+'Ratio.row20' does not depend on any axioms
+'Ratio.row21' does not depend on any axioms
+'Ratio.row22' does not depend on any axioms
+'Ratio.row23' does not depend on any axioms
+'Ratio.row24' does not depend on any axioms
+'Ratio.row25' does not depend on any axioms
+'Ratio.row26' does not depend on any axioms
+'Ratio.row27' does not depend on any axioms
+'Ratio.row28' does not depend on any axioms
+'Ratio.row29' does not depend on any axioms
+'Ratio.row3' does not depend on any axioms
+'Ratio.row30' does not depend on any axioms
+'Ratio.row31' does not depend on any axioms
+'Ratio.row32' does not depend on any axioms
+'Ratio.row33' does not depend on any axioms
+'Ratio.row4' does not depend on any axioms
+'Ratio.row5' does not depend on any axioms
+'Ratio.row6' does not depend on any axioms
+'Ratio.row7' does not depend on any axioms
+'Ratio.row8' does not depend on any axioms
+'Ratio.row9' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row10._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row11._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row12._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row13._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row14._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row15._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row16._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row17._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row18._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row19._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row2._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row20._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row21._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row22._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row23._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row24._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row25._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row26._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row27._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row28._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row29._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row3._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row30._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row31._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row32._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row33._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row4._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row5._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row6._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row7._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row8._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows002.0.Ratio.row9._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows034 (65 declarations)
+'Ratio.group34' does not depend on any axioms
+'Ratio.row34' does not depend on any axioms
+'Ratio.row35' does not depend on any axioms
+'Ratio.row36' does not depend on any axioms
+'Ratio.row37' does not depend on any axioms
+'Ratio.row38' does not depend on any axioms
+'Ratio.row39' does not depend on any axioms
+'Ratio.row40' does not depend on any axioms
+'Ratio.row41' does not depend on any axioms
+'Ratio.row42' does not depend on any axioms
+'Ratio.row43' does not depend on any axioms
+'Ratio.row44' does not depend on any axioms
+'Ratio.row45' does not depend on any axioms
+'Ratio.row46' does not depend on any axioms
+'Ratio.row47' does not depend on any axioms
+'Ratio.row48' does not depend on any axioms
+'Ratio.row49' does not depend on any axioms
+'Ratio.row50' does not depend on any axioms
+'Ratio.row51' does not depend on any axioms
+'Ratio.row52' does not depend on any axioms
+'Ratio.row53' does not depend on any axioms
+'Ratio.row54' does not depend on any axioms
+'Ratio.row55' does not depend on any axioms
+'Ratio.row56' does not depend on any axioms
+'Ratio.row57' does not depend on any axioms
+'Ratio.row58' does not depend on any axioms
+'Ratio.row59' does not depend on any axioms
+'Ratio.row60' does not depend on any axioms
+'Ratio.row61' does not depend on any axioms
+'Ratio.row62' does not depend on any axioms
+'Ratio.row63' does not depend on any axioms
+'Ratio.row64' does not depend on any axioms
+'Ratio.row65' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row34._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row35._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row36._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row37._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row38._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row39._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row40._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row41._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row42._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row43._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row44._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row45._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row46._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row47._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row48._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row49._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row50._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row51._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row52._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row53._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row54._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row55._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row56._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row57._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row58._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row59._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row60._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row61._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row62._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row63._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row64._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows034.0.Ratio.row65._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows066 (65 declarations)
+'Ratio.group66' does not depend on any axioms
+'Ratio.row66' does not depend on any axioms
+'Ratio.row67' does not depend on any axioms
+'Ratio.row68' does not depend on any axioms
+'Ratio.row69' does not depend on any axioms
+'Ratio.row70' does not depend on any axioms
+'Ratio.row71' does not depend on any axioms
+'Ratio.row72' does not depend on any axioms
+'Ratio.row73' does not depend on any axioms
+'Ratio.row74' does not depend on any axioms
+'Ratio.row75' does not depend on any axioms
+'Ratio.row76' does not depend on any axioms
+'Ratio.row77' does not depend on any axioms
+'Ratio.row78' does not depend on any axioms
+'Ratio.row79' does not depend on any axioms
+'Ratio.row80' does not depend on any axioms
+'Ratio.row81' does not depend on any axioms
+'Ratio.row82' does not depend on any axioms
+'Ratio.row83' does not depend on any axioms
+'Ratio.row84' does not depend on any axioms
+'Ratio.row85' does not depend on any axioms
+'Ratio.row86' does not depend on any axioms
+'Ratio.row87' does not depend on any axioms
+'Ratio.row88' does not depend on any axioms
+'Ratio.row89' does not depend on any axioms
+'Ratio.row90' does not depend on any axioms
+'Ratio.row91' does not depend on any axioms
+'Ratio.row92' does not depend on any axioms
+'Ratio.row93' does not depend on any axioms
+'Ratio.row94' does not depend on any axioms
+'Ratio.row95' does not depend on any axioms
+'Ratio.row96' does not depend on any axioms
+'Ratio.row97' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row66._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row67._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row68._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row69._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row70._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row71._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row72._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row73._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row74._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row75._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row76._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row77._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row78._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row79._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row80._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row81._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row82._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row83._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row84._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row85._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row86._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row87._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row88._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row89._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row90._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row91._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row92._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row93._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row94._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row95._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row96._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows066.0.Ratio.row97._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows098 (65 declarations)
+'Ratio.group98' does not depend on any axioms
+'Ratio.row100' does not depend on any axioms
+'Ratio.row101' does not depend on any axioms
+'Ratio.row102' does not depend on any axioms
+'Ratio.row103' does not depend on any axioms
+'Ratio.row104' does not depend on any axioms
+'Ratio.row105' does not depend on any axioms
+'Ratio.row106' does not depend on any axioms
+'Ratio.row107' does not depend on any axioms
+'Ratio.row108' does not depend on any axioms
+'Ratio.row109' does not depend on any axioms
+'Ratio.row110' does not depend on any axioms
+'Ratio.row111' does not depend on any axioms
+'Ratio.row112' does not depend on any axioms
+'Ratio.row113' does not depend on any axioms
+'Ratio.row114' does not depend on any axioms
+'Ratio.row115' does not depend on any axioms
+'Ratio.row116' does not depend on any axioms
+'Ratio.row117' does not depend on any axioms
+'Ratio.row118' does not depend on any axioms
+'Ratio.row119' does not depend on any axioms
+'Ratio.row120' does not depend on any axioms
+'Ratio.row121' does not depend on any axioms
+'Ratio.row122' does not depend on any axioms
+'Ratio.row123' does not depend on any axioms
+'Ratio.row124' does not depend on any axioms
+'Ratio.row125' does not depend on any axioms
+'Ratio.row126' does not depend on any axioms
+'Ratio.row127' does not depend on any axioms
+'Ratio.row128' does not depend on any axioms
+'Ratio.row129' does not depend on any axioms
+'Ratio.row98' does not depend on any axioms
+'Ratio.row99' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row100._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row101._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row102._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row103._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row104._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row105._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row106._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row107._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row108._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row109._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row110._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row111._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row112._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row113._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row114._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row115._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row116._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row117._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row118._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row119._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row120._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row121._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row122._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row123._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row124._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row125._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row126._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row127._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row128._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row129._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row98._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows098.0.Ratio.row99._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows130 (65 declarations)
+'Ratio.group130' does not depend on any axioms
+'Ratio.row130' does not depend on any axioms
+'Ratio.row131' does not depend on any axioms
+'Ratio.row132' does not depend on any axioms
+'Ratio.row133' does not depend on any axioms
+'Ratio.row134' does not depend on any axioms
+'Ratio.row135' does not depend on any axioms
+'Ratio.row136' does not depend on any axioms
+'Ratio.row137' does not depend on any axioms
+'Ratio.row138' does not depend on any axioms
+'Ratio.row139' does not depend on any axioms
+'Ratio.row140' does not depend on any axioms
+'Ratio.row141' does not depend on any axioms
+'Ratio.row142' does not depend on any axioms
+'Ratio.row143' does not depend on any axioms
+'Ratio.row144' does not depend on any axioms
+'Ratio.row145' does not depend on any axioms
+'Ratio.row146' does not depend on any axioms
+'Ratio.row147' does not depend on any axioms
+'Ratio.row148' does not depend on any axioms
+'Ratio.row149' does not depend on any axioms
+'Ratio.row150' does not depend on any axioms
+'Ratio.row151' does not depend on any axioms
+'Ratio.row152' does not depend on any axioms
+'Ratio.row153' does not depend on any axioms
+'Ratio.row154' does not depend on any axioms
+'Ratio.row155' does not depend on any axioms
+'Ratio.row156' does not depend on any axioms
+'Ratio.row157' does not depend on any axioms
+'Ratio.row158' does not depend on any axioms
+'Ratio.row159' does not depend on any axioms
+'Ratio.row160' does not depend on any axioms
+'Ratio.row161' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row130._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row131._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row132._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row133._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row134._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row135._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row136._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row137._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row138._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row139._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row140._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row141._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row142._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row143._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row144._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row145._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row146._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row147._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row148._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row149._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row150._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row151._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row152._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row153._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row154._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row155._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row156._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row157._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row158._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row159._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row160._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows130.0.Ratio.row161._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows162 (65 declarations)
+'Ratio.group162' does not depend on any axioms
+'Ratio.row162' does not depend on any axioms
+'Ratio.row163' does not depend on any axioms
+'Ratio.row164' does not depend on any axioms
+'Ratio.row165' does not depend on any axioms
+'Ratio.row166' does not depend on any axioms
+'Ratio.row167' does not depend on any axioms
+'Ratio.row168' does not depend on any axioms
+'Ratio.row169' does not depend on any axioms
+'Ratio.row170' does not depend on any axioms
+'Ratio.row171' does not depend on any axioms
+'Ratio.row172' does not depend on any axioms
+'Ratio.row173' does not depend on any axioms
+'Ratio.row174' does not depend on any axioms
+'Ratio.row175' does not depend on any axioms
+'Ratio.row176' does not depend on any axioms
+'Ratio.row177' does not depend on any axioms
+'Ratio.row178' does not depend on any axioms
+'Ratio.row179' does not depend on any axioms
+'Ratio.row180' does not depend on any axioms
+'Ratio.row181' does not depend on any axioms
+'Ratio.row182' does not depend on any axioms
+'Ratio.row183' does not depend on any axioms
+'Ratio.row184' does not depend on any axioms
+'Ratio.row185' does not depend on any axioms
+'Ratio.row186' does not depend on any axioms
+'Ratio.row187' does not depend on any axioms
+'Ratio.row188' does not depend on any axioms
+'Ratio.row189' does not depend on any axioms
+'Ratio.row190' does not depend on any axioms
+'Ratio.row191' does not depend on any axioms
+'Ratio.row192' does not depend on any axioms
+'Ratio.row193' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row162._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row163._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row164._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row165._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row166._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row167._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row168._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row169._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row170._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row171._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row172._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row173._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row174._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row175._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row176._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row177._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row178._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row179._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row180._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row181._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row182._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row183._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row184._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row185._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row186._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row187._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row188._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row189._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row190._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row191._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row192._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows162.0.Ratio.row193._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows194 (65 declarations)
+'Ratio.group194' does not depend on any axioms
+'Ratio.row194' does not depend on any axioms
+'Ratio.row195' does not depend on any axioms
+'Ratio.row196' does not depend on any axioms
+'Ratio.row197' does not depend on any axioms
+'Ratio.row198' does not depend on any axioms
+'Ratio.row199' does not depend on any axioms
+'Ratio.row200' does not depend on any axioms
+'Ratio.row201' does not depend on any axioms
+'Ratio.row202' does not depend on any axioms
+'Ratio.row203' does not depend on any axioms
+'Ratio.row204' does not depend on any axioms
+'Ratio.row205' does not depend on any axioms
+'Ratio.row206' does not depend on any axioms
+'Ratio.row207' does not depend on any axioms
+'Ratio.row208' does not depend on any axioms
+'Ratio.row209' does not depend on any axioms
+'Ratio.row210' does not depend on any axioms
+'Ratio.row211' does not depend on any axioms
+'Ratio.row212' does not depend on any axioms
+'Ratio.row213' does not depend on any axioms
+'Ratio.row214' does not depend on any axioms
+'Ratio.row215' does not depend on any axioms
+'Ratio.row216' does not depend on any axioms
+'Ratio.row217' does not depend on any axioms
+'Ratio.row218' does not depend on any axioms
+'Ratio.row219' does not depend on any axioms
+'Ratio.row220' does not depend on any axioms
+'Ratio.row221' does not depend on any axioms
+'Ratio.row222' does not depend on any axioms
+'Ratio.row223' does not depend on any axioms
+'Ratio.row224' does not depend on any axioms
+'Ratio.row225' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row194._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row195._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row196._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row197._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row198._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row199._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row200._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row201._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row202._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row203._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row204._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row205._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row206._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row207._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row208._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row209._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row210._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row211._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row212._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row213._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row214._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row215._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row216._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row217._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row218._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row219._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row220._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row221._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row222._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row223._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row224._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows194.0.Ratio.row225._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows226 (65 declarations)
+'Ratio.group226' does not depend on any axioms
+'Ratio.row226' does not depend on any axioms
+'Ratio.row227' does not depend on any axioms
+'Ratio.row228' does not depend on any axioms
+'Ratio.row229' does not depend on any axioms
+'Ratio.row230' does not depend on any axioms
+'Ratio.row231' does not depend on any axioms
+'Ratio.row232' does not depend on any axioms
+'Ratio.row233' does not depend on any axioms
+'Ratio.row234' does not depend on any axioms
+'Ratio.row235' does not depend on any axioms
+'Ratio.row236' does not depend on any axioms
+'Ratio.row237' does not depend on any axioms
+'Ratio.row238' does not depend on any axioms
+'Ratio.row239' does not depend on any axioms
+'Ratio.row240' does not depend on any axioms
+'Ratio.row241' does not depend on any axioms
+'Ratio.row242' does not depend on any axioms
+'Ratio.row243' does not depend on any axioms
+'Ratio.row244' does not depend on any axioms
+'Ratio.row245' does not depend on any axioms
+'Ratio.row246' does not depend on any axioms
+'Ratio.row247' does not depend on any axioms
+'Ratio.row248' does not depend on any axioms
+'Ratio.row249' does not depend on any axioms
+'Ratio.row250' does not depend on any axioms
+'Ratio.row251' does not depend on any axioms
+'Ratio.row252' does not depend on any axioms
+'Ratio.row253' does not depend on any axioms
+'Ratio.row254' does not depend on any axioms
+'Ratio.row255' does not depend on any axioms
+'Ratio.row256' does not depend on any axioms
+'Ratio.row257' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row226._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row227._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row228._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row229._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row230._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row231._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row232._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row233._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row234._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row235._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row236._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row237._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row238._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row239._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row240._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row241._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row242._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row243._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row244._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row245._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row246._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row247._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row248._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row249._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row250._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row251._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row252._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row253._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row254._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row255._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row256._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows226.0.Ratio.row257._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows258 (65 declarations)
+'Ratio.group258' does not depend on any axioms
+'Ratio.row258' does not depend on any axioms
+'Ratio.row259' does not depend on any axioms
+'Ratio.row260' does not depend on any axioms
+'Ratio.row261' does not depend on any axioms
+'Ratio.row262' does not depend on any axioms
+'Ratio.row263' does not depend on any axioms
+'Ratio.row264' does not depend on any axioms
+'Ratio.row265' does not depend on any axioms
+'Ratio.row266' does not depend on any axioms
+'Ratio.row267' does not depend on any axioms
+'Ratio.row268' does not depend on any axioms
+'Ratio.row269' does not depend on any axioms
+'Ratio.row270' does not depend on any axioms
+'Ratio.row271' does not depend on any axioms
+'Ratio.row272' does not depend on any axioms
+'Ratio.row273' does not depend on any axioms
+'Ratio.row274' does not depend on any axioms
+'Ratio.row275' does not depend on any axioms
+'Ratio.row276' does not depend on any axioms
+'Ratio.row277' does not depend on any axioms
+'Ratio.row278' does not depend on any axioms
+'Ratio.row279' does not depend on any axioms
+'Ratio.row280' does not depend on any axioms
+'Ratio.row281' does not depend on any axioms
+'Ratio.row282' does not depend on any axioms
+'Ratio.row283' does not depend on any axioms
+'Ratio.row284' does not depend on any axioms
+'Ratio.row285' does not depend on any axioms
+'Ratio.row286' does not depend on any axioms
+'Ratio.row287' does not depend on any axioms
+'Ratio.row288' does not depend on any axioms
+'Ratio.row289' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row258._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row259._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row260._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row261._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row262._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row263._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row264._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row265._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row266._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row267._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row268._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row269._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row270._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row271._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row272._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row273._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row274._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row275._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row276._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row277._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row278._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row279._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row280._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row281._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row282._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row283._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row284._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row285._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row286._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row287._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row288._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows258.0.Ratio.row289._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows290 (65 declarations)
+'Ratio.group290' does not depend on any axioms
+'Ratio.row290' does not depend on any axioms
+'Ratio.row291' does not depend on any axioms
+'Ratio.row292' does not depend on any axioms
+'Ratio.row293' does not depend on any axioms
+'Ratio.row294' does not depend on any axioms
+'Ratio.row295' does not depend on any axioms
+'Ratio.row296' does not depend on any axioms
+'Ratio.row297' does not depend on any axioms
+'Ratio.row298' does not depend on any axioms
+'Ratio.row299' does not depend on any axioms
+'Ratio.row300' does not depend on any axioms
+'Ratio.row301' does not depend on any axioms
+'Ratio.row302' does not depend on any axioms
+'Ratio.row303' does not depend on any axioms
+'Ratio.row304' does not depend on any axioms
+'Ratio.row305' does not depend on any axioms
+'Ratio.row306' does not depend on any axioms
+'Ratio.row307' does not depend on any axioms
+'Ratio.row308' does not depend on any axioms
+'Ratio.row309' does not depend on any axioms
+'Ratio.row310' does not depend on any axioms
+'Ratio.row311' does not depend on any axioms
+'Ratio.row312' does not depend on any axioms
+'Ratio.row313' does not depend on any axioms
+'Ratio.row314' does not depend on any axioms
+'Ratio.row315' does not depend on any axioms
+'Ratio.row316' does not depend on any axioms
+'Ratio.row317' does not depend on any axioms
+'Ratio.row318' does not depend on any axioms
+'Ratio.row319' does not depend on any axioms
+'Ratio.row320' does not depend on any axioms
+'Ratio.row321' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row290._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row291._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row292._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row293._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row294._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row295._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row296._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row297._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row298._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row299._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row300._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row301._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row302._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row303._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row304._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row305._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row306._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row307._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row308._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row309._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row310._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row311._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row312._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row313._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row314._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row315._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row316._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row317._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row318._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row319._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row320._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows290.0.Ratio.row321._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows322 (65 declarations)
+'Ratio.group322' does not depend on any axioms
+'Ratio.row322' does not depend on any axioms
+'Ratio.row323' does not depend on any axioms
+'Ratio.row324' does not depend on any axioms
+'Ratio.row325' does not depend on any axioms
+'Ratio.row326' does not depend on any axioms
+'Ratio.row327' does not depend on any axioms
+'Ratio.row328' does not depend on any axioms
+'Ratio.row329' does not depend on any axioms
+'Ratio.row330' does not depend on any axioms
+'Ratio.row331' does not depend on any axioms
+'Ratio.row332' does not depend on any axioms
+'Ratio.row333' does not depend on any axioms
+'Ratio.row334' does not depend on any axioms
+'Ratio.row335' does not depend on any axioms
+'Ratio.row336' does not depend on any axioms
+'Ratio.row337' does not depend on any axioms
+'Ratio.row338' does not depend on any axioms
+'Ratio.row339' does not depend on any axioms
+'Ratio.row340' does not depend on any axioms
+'Ratio.row341' does not depend on any axioms
+'Ratio.row342' does not depend on any axioms
+'Ratio.row343' does not depend on any axioms
+'Ratio.row344' does not depend on any axioms
+'Ratio.row345' does not depend on any axioms
+'Ratio.row346' does not depend on any axioms
+'Ratio.row347' does not depend on any axioms
+'Ratio.row348' does not depend on any axioms
+'Ratio.row349' does not depend on any axioms
+'Ratio.row350' does not depend on any axioms
+'Ratio.row351' does not depend on any axioms
+'Ratio.row352' does not depend on any axioms
+'Ratio.row353' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row322._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row323._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row324._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row325._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row326._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row327._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row328._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row329._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row330._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row331._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row332._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row333._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row334._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row335._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row336._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row337._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row338._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row339._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row340._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row341._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row342._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row343._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row344._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row345._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row346._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row347._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row348._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row349._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row350._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row351._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row352._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows322.0.Ratio.row353._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows354 (65 declarations)
+'Ratio.group354' does not depend on any axioms
+'Ratio.row354' does not depend on any axioms
+'Ratio.row355' does not depend on any axioms
+'Ratio.row356' does not depend on any axioms
+'Ratio.row357' does not depend on any axioms
+'Ratio.row358' does not depend on any axioms
+'Ratio.row359' does not depend on any axioms
+'Ratio.row360' does not depend on any axioms
+'Ratio.row361' does not depend on any axioms
+'Ratio.row362' does not depend on any axioms
+'Ratio.row363' does not depend on any axioms
+'Ratio.row364' does not depend on any axioms
+'Ratio.row365' does not depend on any axioms
+'Ratio.row366' does not depend on any axioms
+'Ratio.row367' does not depend on any axioms
+'Ratio.row368' does not depend on any axioms
+'Ratio.row369' does not depend on any axioms
+'Ratio.row370' does not depend on any axioms
+'Ratio.row371' does not depend on any axioms
+'Ratio.row372' does not depend on any axioms
+'Ratio.row373' does not depend on any axioms
+'Ratio.row374' does not depend on any axioms
+'Ratio.row375' does not depend on any axioms
+'Ratio.row376' does not depend on any axioms
+'Ratio.row377' does not depend on any axioms
+'Ratio.row378' does not depend on any axioms
+'Ratio.row379' does not depend on any axioms
+'Ratio.row380' does not depend on any axioms
+'Ratio.row381' does not depend on any axioms
+'Ratio.row382' does not depend on any axioms
+'Ratio.row383' does not depend on any axioms
+'Ratio.row384' does not depend on any axioms
+'Ratio.row385' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row354._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row355._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row356._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row357._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row358._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row359._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row360._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row361._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row362._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row363._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row364._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row365._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row366._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row367._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row368._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row369._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row370._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row371._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row372._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row373._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row374._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row375._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row376._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row377._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row378._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row379._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row380._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row381._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row382._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row383._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row384._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows354.0.Ratio.row385._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows386 (65 declarations)
+'Ratio.group386' does not depend on any axioms
+'Ratio.row386' does not depend on any axioms
+'Ratio.row387' does not depend on any axioms
+'Ratio.row388' does not depend on any axioms
+'Ratio.row389' does not depend on any axioms
+'Ratio.row390' does not depend on any axioms
+'Ratio.row391' does not depend on any axioms
+'Ratio.row392' does not depend on any axioms
+'Ratio.row393' does not depend on any axioms
+'Ratio.row394' does not depend on any axioms
+'Ratio.row395' does not depend on any axioms
+'Ratio.row396' does not depend on any axioms
+'Ratio.row397' does not depend on any axioms
+'Ratio.row398' does not depend on any axioms
+'Ratio.row399' does not depend on any axioms
+'Ratio.row400' does not depend on any axioms
+'Ratio.row401' does not depend on any axioms
+'Ratio.row402' does not depend on any axioms
+'Ratio.row403' does not depend on any axioms
+'Ratio.row404' does not depend on any axioms
+'Ratio.row405' does not depend on any axioms
+'Ratio.row406' does not depend on any axioms
+'Ratio.row407' does not depend on any axioms
+'Ratio.row408' does not depend on any axioms
+'Ratio.row409' does not depend on any axioms
+'Ratio.row410' does not depend on any axioms
+'Ratio.row411' does not depend on any axioms
+'Ratio.row412' does not depend on any axioms
+'Ratio.row413' does not depend on any axioms
+'Ratio.row414' does not depend on any axioms
+'Ratio.row415' does not depend on any axioms
+'Ratio.row416' does not depend on any axioms
+'Ratio.row417' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row386._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row387._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row388._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row389._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row390._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row391._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row392._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row393._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row394._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row395._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row396._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row397._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row398._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row399._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row400._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row401._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row402._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row403._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row404._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row405._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row406._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row407._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row408._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row409._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row410._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row411._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row412._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row413._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row414._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row415._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row416._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows386.0.Ratio.row417._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows418 (65 declarations)
+'Ratio.group418' does not depend on any axioms
+'Ratio.row418' does not depend on any axioms
+'Ratio.row419' does not depend on any axioms
+'Ratio.row420' does not depend on any axioms
+'Ratio.row421' does not depend on any axioms
+'Ratio.row422' does not depend on any axioms
+'Ratio.row423' does not depend on any axioms
+'Ratio.row424' does not depend on any axioms
+'Ratio.row425' does not depend on any axioms
+'Ratio.row426' does not depend on any axioms
+'Ratio.row427' does not depend on any axioms
+'Ratio.row428' does not depend on any axioms
+'Ratio.row429' does not depend on any axioms
+'Ratio.row430' does not depend on any axioms
+'Ratio.row431' does not depend on any axioms
+'Ratio.row432' does not depend on any axioms
+'Ratio.row433' does not depend on any axioms
+'Ratio.row434' does not depend on any axioms
+'Ratio.row435' does not depend on any axioms
+'Ratio.row436' does not depend on any axioms
+'Ratio.row437' does not depend on any axioms
+'Ratio.row438' does not depend on any axioms
+'Ratio.row439' does not depend on any axioms
+'Ratio.row440' does not depend on any axioms
+'Ratio.row441' does not depend on any axioms
+'Ratio.row442' does not depend on any axioms
+'Ratio.row443' does not depend on any axioms
+'Ratio.row444' does not depend on any axioms
+'Ratio.row445' does not depend on any axioms
+'Ratio.row446' does not depend on any axioms
+'Ratio.row447' does not depend on any axioms
+'Ratio.row448' does not depend on any axioms
+'Ratio.row449' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row418._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row419._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row420._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row421._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row422._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row423._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row424._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row425._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row426._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row427._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row428._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row429._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row430._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row431._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row432._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row433._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row434._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row435._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row436._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row437._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row438._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row439._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row440._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row441._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row442._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row443._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row444._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row445._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row446._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row447._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row448._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows418.0.Ratio.row449._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows450 (65 declarations)
+'Ratio.group450' does not depend on any axioms
+'Ratio.row450' does not depend on any axioms
+'Ratio.row451' does not depend on any axioms
+'Ratio.row452' does not depend on any axioms
+'Ratio.row453' does not depend on any axioms
+'Ratio.row454' does not depend on any axioms
+'Ratio.row455' does not depend on any axioms
+'Ratio.row456' does not depend on any axioms
+'Ratio.row457' does not depend on any axioms
+'Ratio.row458' does not depend on any axioms
+'Ratio.row459' does not depend on any axioms
+'Ratio.row460' does not depend on any axioms
+'Ratio.row461' does not depend on any axioms
+'Ratio.row462' does not depend on any axioms
+'Ratio.row463' does not depend on any axioms
+'Ratio.row464' does not depend on any axioms
+'Ratio.row465' does not depend on any axioms
+'Ratio.row466' does not depend on any axioms
+'Ratio.row467' does not depend on any axioms
+'Ratio.row468' does not depend on any axioms
+'Ratio.row469' does not depend on any axioms
+'Ratio.row470' does not depend on any axioms
+'Ratio.row471' does not depend on any axioms
+'Ratio.row472' does not depend on any axioms
+'Ratio.row473' does not depend on any axioms
+'Ratio.row474' does not depend on any axioms
+'Ratio.row475' does not depend on any axioms
+'Ratio.row476' does not depend on any axioms
+'Ratio.row477' does not depend on any axioms
+'Ratio.row478' does not depend on any axioms
+'Ratio.row479' does not depend on any axioms
+'Ratio.row480' does not depend on any axioms
+'Ratio.row481' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row450._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row451._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row452._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row453._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row454._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row455._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row456._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row457._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row458._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row459._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row460._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row461._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row462._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row463._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row464._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row465._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row466._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row467._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row468._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row469._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row470._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row471._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row472._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row473._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row474._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row475._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row476._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row477._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row478._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row479._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row480._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows450.0.Ratio.row481._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows482 (65 declarations)
+'Ratio.group482' does not depend on any axioms
+'Ratio.row482' does not depend on any axioms
+'Ratio.row483' does not depend on any axioms
+'Ratio.row484' does not depend on any axioms
+'Ratio.row485' does not depend on any axioms
+'Ratio.row486' does not depend on any axioms
+'Ratio.row487' does not depend on any axioms
+'Ratio.row488' does not depend on any axioms
+'Ratio.row489' does not depend on any axioms
+'Ratio.row490' does not depend on any axioms
+'Ratio.row491' does not depend on any axioms
+'Ratio.row492' does not depend on any axioms
+'Ratio.row493' does not depend on any axioms
+'Ratio.row494' does not depend on any axioms
+'Ratio.row495' does not depend on any axioms
+'Ratio.row496' does not depend on any axioms
+'Ratio.row497' does not depend on any axioms
+'Ratio.row498' does not depend on any axioms
+'Ratio.row499' does not depend on any axioms
+'Ratio.row500' does not depend on any axioms
+'Ratio.row501' does not depend on any axioms
+'Ratio.row502' does not depend on any axioms
+'Ratio.row503' does not depend on any axioms
+'Ratio.row504' does not depend on any axioms
+'Ratio.row505' does not depend on any axioms
+'Ratio.row506' does not depend on any axioms
+'Ratio.row507' does not depend on any axioms
+'Ratio.row508' does not depend on any axioms
+'Ratio.row509' does not depend on any axioms
+'Ratio.row510' does not depend on any axioms
+'Ratio.row511' does not depend on any axioms
+'Ratio.row512' does not depend on any axioms
+'Ratio.row513' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row482._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row483._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row484._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row485._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row486._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row487._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row488._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row489._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row490._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row491._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row492._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row493._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row494._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row495._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row496._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row497._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row498._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row499._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row500._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row501._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row502._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row503._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row504._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row505._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row506._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row507._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row508._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row509._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row510._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row511._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row512._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows482.0.Ratio.row513._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows514 (65 declarations)
+'Ratio.group514' does not depend on any axioms
+'Ratio.row514' does not depend on any axioms
+'Ratio.row515' does not depend on any axioms
+'Ratio.row516' does not depend on any axioms
+'Ratio.row517' does not depend on any axioms
+'Ratio.row518' does not depend on any axioms
+'Ratio.row519' does not depend on any axioms
+'Ratio.row520' does not depend on any axioms
+'Ratio.row521' does not depend on any axioms
+'Ratio.row522' does not depend on any axioms
+'Ratio.row523' does not depend on any axioms
+'Ratio.row524' does not depend on any axioms
+'Ratio.row525' does not depend on any axioms
+'Ratio.row526' does not depend on any axioms
+'Ratio.row527' does not depend on any axioms
+'Ratio.row528' does not depend on any axioms
+'Ratio.row529' does not depend on any axioms
+'Ratio.row530' does not depend on any axioms
+'Ratio.row531' does not depend on any axioms
+'Ratio.row532' does not depend on any axioms
+'Ratio.row533' does not depend on any axioms
+'Ratio.row534' does not depend on any axioms
+'Ratio.row535' does not depend on any axioms
+'Ratio.row536' does not depend on any axioms
+'Ratio.row537' does not depend on any axioms
+'Ratio.row538' does not depend on any axioms
+'Ratio.row539' does not depend on any axioms
+'Ratio.row540' does not depend on any axioms
+'Ratio.row541' does not depend on any axioms
+'Ratio.row542' does not depend on any axioms
+'Ratio.row543' does not depend on any axioms
+'Ratio.row544' does not depend on any axioms
+'Ratio.row545' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row514._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row515._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row516._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row517._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row518._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row519._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row520._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row521._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row522._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row523._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row524._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row525._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row526._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row527._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row528._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row529._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row530._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row531._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row532._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row533._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row534._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row535._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row536._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row537._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row538._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row539._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row540._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row541._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row542._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row543._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row544._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows514.0.Ratio.row545._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows546 (65 declarations)
+'Ratio.group546' does not depend on any axioms
+'Ratio.row546' does not depend on any axioms
+'Ratio.row547' does not depend on any axioms
+'Ratio.row548' does not depend on any axioms
+'Ratio.row549' does not depend on any axioms
+'Ratio.row550' does not depend on any axioms
+'Ratio.row551' does not depend on any axioms
+'Ratio.row552' does not depend on any axioms
+'Ratio.row553' does not depend on any axioms
+'Ratio.row554' does not depend on any axioms
+'Ratio.row555' does not depend on any axioms
+'Ratio.row556' does not depend on any axioms
+'Ratio.row557' does not depend on any axioms
+'Ratio.row558' does not depend on any axioms
+'Ratio.row559' does not depend on any axioms
+'Ratio.row560' does not depend on any axioms
+'Ratio.row561' does not depend on any axioms
+'Ratio.row562' does not depend on any axioms
+'Ratio.row563' does not depend on any axioms
+'Ratio.row564' does not depend on any axioms
+'Ratio.row565' does not depend on any axioms
+'Ratio.row566' does not depend on any axioms
+'Ratio.row567' does not depend on any axioms
+'Ratio.row568' does not depend on any axioms
+'Ratio.row569' does not depend on any axioms
+'Ratio.row570' does not depend on any axioms
+'Ratio.row571' does not depend on any axioms
+'Ratio.row572' does not depend on any axioms
+'Ratio.row573' does not depend on any axioms
+'Ratio.row574' does not depend on any axioms
+'Ratio.row575' does not depend on any axioms
+'Ratio.row576' does not depend on any axioms
+'Ratio.row577' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row546._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row547._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row548._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row549._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row550._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row551._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row552._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row553._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row554._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row555._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row556._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row557._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row558._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row559._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row560._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row561._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row562._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row563._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row564._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row565._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row566._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row567._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row568._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row569._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row570._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row571._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row572._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row573._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row574._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row575._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row576._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows546.0.Ratio.row577._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows578 (65 declarations)
+'Ratio.group578' does not depend on any axioms
+'Ratio.row578' does not depend on any axioms
+'Ratio.row579' does not depend on any axioms
+'Ratio.row580' does not depend on any axioms
+'Ratio.row581' does not depend on any axioms
+'Ratio.row582' does not depend on any axioms
+'Ratio.row583' does not depend on any axioms
+'Ratio.row584' does not depend on any axioms
+'Ratio.row585' does not depend on any axioms
+'Ratio.row586' does not depend on any axioms
+'Ratio.row587' does not depend on any axioms
+'Ratio.row588' does not depend on any axioms
+'Ratio.row589' does not depend on any axioms
+'Ratio.row590' does not depend on any axioms
+'Ratio.row591' does not depend on any axioms
+'Ratio.row592' does not depend on any axioms
+'Ratio.row593' does not depend on any axioms
+'Ratio.row594' does not depend on any axioms
+'Ratio.row595' does not depend on any axioms
+'Ratio.row596' does not depend on any axioms
+'Ratio.row597' does not depend on any axioms
+'Ratio.row598' does not depend on any axioms
+'Ratio.row599' does not depend on any axioms
+'Ratio.row600' does not depend on any axioms
+'Ratio.row601' does not depend on any axioms
+'Ratio.row602' does not depend on any axioms
+'Ratio.row603' does not depend on any axioms
+'Ratio.row604' does not depend on any axioms
+'Ratio.row605' does not depend on any axioms
+'Ratio.row606' does not depend on any axioms
+'Ratio.row607' does not depend on any axioms
+'Ratio.row608' does not depend on any axioms
+'Ratio.row609' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row578._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row579._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row580._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row581._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row582._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row583._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row584._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row585._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row586._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row587._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row588._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row589._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row590._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row591._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row592._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row593._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row594._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row595._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row596._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row597._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row598._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row599._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row600._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row601._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row602._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row603._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row604._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row605._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row606._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row607._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row608._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows578.0.Ratio.row609._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows610 (65 declarations)
+'Ratio.group610' does not depend on any axioms
+'Ratio.row610' does not depend on any axioms
+'Ratio.row611' does not depend on any axioms
+'Ratio.row612' does not depend on any axioms
+'Ratio.row613' does not depend on any axioms
+'Ratio.row614' does not depend on any axioms
+'Ratio.row615' does not depend on any axioms
+'Ratio.row616' does not depend on any axioms
+'Ratio.row617' does not depend on any axioms
+'Ratio.row618' does not depend on any axioms
+'Ratio.row619' does not depend on any axioms
+'Ratio.row620' does not depend on any axioms
+'Ratio.row621' does not depend on any axioms
+'Ratio.row622' does not depend on any axioms
+'Ratio.row623' does not depend on any axioms
+'Ratio.row624' does not depend on any axioms
+'Ratio.row625' does not depend on any axioms
+'Ratio.row626' does not depend on any axioms
+'Ratio.row627' does not depend on any axioms
+'Ratio.row628' does not depend on any axioms
+'Ratio.row629' does not depend on any axioms
+'Ratio.row630' does not depend on any axioms
+'Ratio.row631' does not depend on any axioms
+'Ratio.row632' does not depend on any axioms
+'Ratio.row633' does not depend on any axioms
+'Ratio.row634' does not depend on any axioms
+'Ratio.row635' does not depend on any axioms
+'Ratio.row636' does not depend on any axioms
+'Ratio.row637' does not depend on any axioms
+'Ratio.row638' does not depend on any axioms
+'Ratio.row639' does not depend on any axioms
+'Ratio.row640' does not depend on any axioms
+'Ratio.row641' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row610._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row611._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row612._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row613._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row614._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row615._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row616._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row617._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row618._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row619._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row620._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row621._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row622._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row623._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row624._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row625._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row626._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row627._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row628._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row629._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row630._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row631._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row632._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row633._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row634._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row635._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row636._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row637._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row638._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row639._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row640._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows610.0.Ratio.row641._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows642 (65 declarations)
+'Ratio.group642' does not depend on any axioms
+'Ratio.row642' does not depend on any axioms
+'Ratio.row643' does not depend on any axioms
+'Ratio.row644' does not depend on any axioms
+'Ratio.row645' does not depend on any axioms
+'Ratio.row646' does not depend on any axioms
+'Ratio.row647' does not depend on any axioms
+'Ratio.row648' does not depend on any axioms
+'Ratio.row649' does not depend on any axioms
+'Ratio.row650' does not depend on any axioms
+'Ratio.row651' does not depend on any axioms
+'Ratio.row652' does not depend on any axioms
+'Ratio.row653' does not depend on any axioms
+'Ratio.row654' does not depend on any axioms
+'Ratio.row655' does not depend on any axioms
+'Ratio.row656' does not depend on any axioms
+'Ratio.row657' does not depend on any axioms
+'Ratio.row658' does not depend on any axioms
+'Ratio.row659' does not depend on any axioms
+'Ratio.row660' does not depend on any axioms
+'Ratio.row661' does not depend on any axioms
+'Ratio.row662' does not depend on any axioms
+'Ratio.row663' does not depend on any axioms
+'Ratio.row664' does not depend on any axioms
+'Ratio.row665' does not depend on any axioms
+'Ratio.row666' does not depend on any axioms
+'Ratio.row667' does not depend on any axioms
+'Ratio.row668' does not depend on any axioms
+'Ratio.row669' does not depend on any axioms
+'Ratio.row670' does not depend on any axioms
+'Ratio.row671' does not depend on any axioms
+'Ratio.row672' does not depend on any axioms
+'Ratio.row673' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row642._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row643._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row644._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row645._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row646._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row647._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row648._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row649._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row650._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row651._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row652._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row653._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row654._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row655._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row656._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row657._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row658._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row659._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row660._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row661._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row662._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row663._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row664._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row665._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row666._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row667._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row668._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row669._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row670._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row671._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row672._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows642.0.Ratio.row673._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows674 (65 declarations)
+'Ratio.group674' does not depend on any axioms
+'Ratio.row674' does not depend on any axioms
+'Ratio.row675' does not depend on any axioms
+'Ratio.row676' does not depend on any axioms
+'Ratio.row677' does not depend on any axioms
+'Ratio.row678' does not depend on any axioms
+'Ratio.row679' does not depend on any axioms
+'Ratio.row680' does not depend on any axioms
+'Ratio.row681' does not depend on any axioms
+'Ratio.row682' does not depend on any axioms
+'Ratio.row683' does not depend on any axioms
+'Ratio.row684' does not depend on any axioms
+'Ratio.row685' does not depend on any axioms
+'Ratio.row686' does not depend on any axioms
+'Ratio.row687' does not depend on any axioms
+'Ratio.row688' does not depend on any axioms
+'Ratio.row689' does not depend on any axioms
+'Ratio.row690' does not depend on any axioms
+'Ratio.row691' does not depend on any axioms
+'Ratio.row692' does not depend on any axioms
+'Ratio.row693' does not depend on any axioms
+'Ratio.row694' does not depend on any axioms
+'Ratio.row695' does not depend on any axioms
+'Ratio.row696' does not depend on any axioms
+'Ratio.row697' does not depend on any axioms
+'Ratio.row698' does not depend on any axioms
+'Ratio.row699' does not depend on any axioms
+'Ratio.row700' does not depend on any axioms
+'Ratio.row701' does not depend on any axioms
+'Ratio.row702' does not depend on any axioms
+'Ratio.row703' does not depend on any axioms
+'Ratio.row704' does not depend on any axioms
+'Ratio.row705' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row674._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row675._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row676._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row677._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row678._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row679._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row680._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row681._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row682._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row683._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row684._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row685._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row686._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row687._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row688._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row689._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row690._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row691._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row692._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row693._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row694._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row695._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row696._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row697._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row698._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row699._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row700._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row701._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row702._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row703._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row704._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows674.0.Ratio.row705._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows706 (65 declarations)
+'Ratio.group706' does not depend on any axioms
+'Ratio.row706' does not depend on any axioms
+'Ratio.row707' does not depend on any axioms
+'Ratio.row708' does not depend on any axioms
+'Ratio.row709' does not depend on any axioms
+'Ratio.row710' does not depend on any axioms
+'Ratio.row711' does not depend on any axioms
+'Ratio.row712' does not depend on any axioms
+'Ratio.row713' does not depend on any axioms
+'Ratio.row714' does not depend on any axioms
+'Ratio.row715' does not depend on any axioms
+'Ratio.row716' does not depend on any axioms
+'Ratio.row717' does not depend on any axioms
+'Ratio.row718' does not depend on any axioms
+'Ratio.row719' does not depend on any axioms
+'Ratio.row720' does not depend on any axioms
+'Ratio.row721' does not depend on any axioms
+'Ratio.row722' does not depend on any axioms
+'Ratio.row723' does not depend on any axioms
+'Ratio.row724' does not depend on any axioms
+'Ratio.row725' does not depend on any axioms
+'Ratio.row726' does not depend on any axioms
+'Ratio.row727' does not depend on any axioms
+'Ratio.row728' does not depend on any axioms
+'Ratio.row729' does not depend on any axioms
+'Ratio.row730' does not depend on any axioms
+'Ratio.row731' does not depend on any axioms
+'Ratio.row732' does not depend on any axioms
+'Ratio.row733' does not depend on any axioms
+'Ratio.row734' does not depend on any axioms
+'Ratio.row735' does not depend on any axioms
+'Ratio.row736' does not depend on any axioms
+'Ratio.row737' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row706._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row707._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row708._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row709._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row710._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row711._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row712._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row713._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row714._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row715._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row716._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row717._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row718._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row719._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row720._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row721._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row722._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row723._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row724._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row725._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row726._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row727._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row728._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row729._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row730._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row731._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row732._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row733._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row734._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row735._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row736._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows706.0.Ratio.row737._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows738 (65 declarations)
+'Ratio.group738' does not depend on any axioms
+'Ratio.row738' does not depend on any axioms
+'Ratio.row739' does not depend on any axioms
+'Ratio.row740' does not depend on any axioms
+'Ratio.row741' does not depend on any axioms
+'Ratio.row742' does not depend on any axioms
+'Ratio.row743' does not depend on any axioms
+'Ratio.row744' does not depend on any axioms
+'Ratio.row745' does not depend on any axioms
+'Ratio.row746' does not depend on any axioms
+'Ratio.row747' does not depend on any axioms
+'Ratio.row748' does not depend on any axioms
+'Ratio.row749' does not depend on any axioms
+'Ratio.row750' does not depend on any axioms
+'Ratio.row751' does not depend on any axioms
+'Ratio.row752' does not depend on any axioms
+'Ratio.row753' does not depend on any axioms
+'Ratio.row754' does not depend on any axioms
+'Ratio.row755' does not depend on any axioms
+'Ratio.row756' does not depend on any axioms
+'Ratio.row757' does not depend on any axioms
+'Ratio.row758' does not depend on any axioms
+'Ratio.row759' does not depend on any axioms
+'Ratio.row760' does not depend on any axioms
+'Ratio.row761' does not depend on any axioms
+'Ratio.row762' does not depend on any axioms
+'Ratio.row763' does not depend on any axioms
+'Ratio.row764' does not depend on any axioms
+'Ratio.row765' does not depend on any axioms
+'Ratio.row766' does not depend on any axioms
+'Ratio.row767' does not depend on any axioms
+'Ratio.row768' does not depend on any axioms
+'Ratio.row769' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row738._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row739._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row740._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row741._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row742._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row743._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row744._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row745._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row746._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row747._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row748._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row749._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row750._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row751._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row752._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row753._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row754._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row755._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row756._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row757._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row758._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row759._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row760._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row761._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row762._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row763._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row764._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row765._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row766._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row767._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row768._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows738.0.Ratio.row769._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows770 (65 declarations)
+'Ratio.group770' does not depend on any axioms
+'Ratio.row770' does not depend on any axioms
+'Ratio.row771' does not depend on any axioms
+'Ratio.row772' does not depend on any axioms
+'Ratio.row773' does not depend on any axioms
+'Ratio.row774' does not depend on any axioms
+'Ratio.row775' does not depend on any axioms
+'Ratio.row776' does not depend on any axioms
+'Ratio.row777' does not depend on any axioms
+'Ratio.row778' does not depend on any axioms
+'Ratio.row779' does not depend on any axioms
+'Ratio.row780' does not depend on any axioms
+'Ratio.row781' does not depend on any axioms
+'Ratio.row782' does not depend on any axioms
+'Ratio.row783' does not depend on any axioms
+'Ratio.row784' does not depend on any axioms
+'Ratio.row785' does not depend on any axioms
+'Ratio.row786' does not depend on any axioms
+'Ratio.row787' does not depend on any axioms
+'Ratio.row788' does not depend on any axioms
+'Ratio.row789' does not depend on any axioms
+'Ratio.row790' does not depend on any axioms
+'Ratio.row791' does not depend on any axioms
+'Ratio.row792' does not depend on any axioms
+'Ratio.row793' does not depend on any axioms
+'Ratio.row794' does not depend on any axioms
+'Ratio.row795' does not depend on any axioms
+'Ratio.row796' does not depend on any axioms
+'Ratio.row797' does not depend on any axioms
+'Ratio.row798' does not depend on any axioms
+'Ratio.row799' does not depend on any axioms
+'Ratio.row800' does not depend on any axioms
+'Ratio.row801' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row770._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row771._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row772._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row773._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row774._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row775._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row776._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row777._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row778._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row779._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row780._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row781._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row782._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row783._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row784._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row785._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row786._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row787._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row788._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row789._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row790._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row791._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row792._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row793._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row794._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row795._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row796._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row797._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row798._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row799._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row800._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows770.0.Ratio.row801._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows802 (65 declarations)
+'Ratio.group802' does not depend on any axioms
+'Ratio.row802' does not depend on any axioms
+'Ratio.row803' does not depend on any axioms
+'Ratio.row804' does not depend on any axioms
+'Ratio.row805' does not depend on any axioms
+'Ratio.row806' does not depend on any axioms
+'Ratio.row807' does not depend on any axioms
+'Ratio.row808' does not depend on any axioms
+'Ratio.row809' does not depend on any axioms
+'Ratio.row810' does not depend on any axioms
+'Ratio.row811' does not depend on any axioms
+'Ratio.row812' does not depend on any axioms
+'Ratio.row813' does not depend on any axioms
+'Ratio.row814' does not depend on any axioms
+'Ratio.row815' does not depend on any axioms
+'Ratio.row816' does not depend on any axioms
+'Ratio.row817' does not depend on any axioms
+'Ratio.row818' does not depend on any axioms
+'Ratio.row819' does not depend on any axioms
+'Ratio.row820' does not depend on any axioms
+'Ratio.row821' does not depend on any axioms
+'Ratio.row822' does not depend on any axioms
+'Ratio.row823' does not depend on any axioms
+'Ratio.row824' does not depend on any axioms
+'Ratio.row825' does not depend on any axioms
+'Ratio.row826' does not depend on any axioms
+'Ratio.row827' does not depend on any axioms
+'Ratio.row828' does not depend on any axioms
+'Ratio.row829' does not depend on any axioms
+'Ratio.row830' does not depend on any axioms
+'Ratio.row831' does not depend on any axioms
+'Ratio.row832' does not depend on any axioms
+'Ratio.row833' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row802._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row803._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row804._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row805._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row806._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row807._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row808._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row809._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row810._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row811._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row812._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row813._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row814._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row815._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row816._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row817._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row818._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row819._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row820._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row821._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row822._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row823._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row824._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row825._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row826._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row827._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row828._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row829._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row830._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row831._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row832._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows802.0.Ratio.row833._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows834 (65 declarations)
+'Ratio.group834' does not depend on any axioms
+'Ratio.row834' does not depend on any axioms
+'Ratio.row835' does not depend on any axioms
+'Ratio.row836' does not depend on any axioms
+'Ratio.row837' does not depend on any axioms
+'Ratio.row838' does not depend on any axioms
+'Ratio.row839' does not depend on any axioms
+'Ratio.row840' does not depend on any axioms
+'Ratio.row841' does not depend on any axioms
+'Ratio.row842' does not depend on any axioms
+'Ratio.row843' does not depend on any axioms
+'Ratio.row844' does not depend on any axioms
+'Ratio.row845' does not depend on any axioms
+'Ratio.row846' does not depend on any axioms
+'Ratio.row847' does not depend on any axioms
+'Ratio.row848' does not depend on any axioms
+'Ratio.row849' does not depend on any axioms
+'Ratio.row850' does not depend on any axioms
+'Ratio.row851' does not depend on any axioms
+'Ratio.row852' does not depend on any axioms
+'Ratio.row853' does not depend on any axioms
+'Ratio.row854' does not depend on any axioms
+'Ratio.row855' does not depend on any axioms
+'Ratio.row856' does not depend on any axioms
+'Ratio.row857' does not depend on any axioms
+'Ratio.row858' does not depend on any axioms
+'Ratio.row859' does not depend on any axioms
+'Ratio.row860' does not depend on any axioms
+'Ratio.row861' does not depend on any axioms
+'Ratio.row862' does not depend on any axioms
+'Ratio.row863' does not depend on any axioms
+'Ratio.row864' does not depend on any axioms
+'Ratio.row865' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row834._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row835._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row836._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row837._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row838._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row839._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row840._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row841._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row842._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row843._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row844._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row845._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row846._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row847._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row848._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row849._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row850._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row851._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row852._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row853._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row854._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row855._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row856._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row857._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row858._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row859._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row860._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row861._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row862._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row863._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row864._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows834.0.Ratio.row865._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows866 (65 declarations)
+'Ratio.group866' does not depend on any axioms
+'Ratio.row866' does not depend on any axioms
+'Ratio.row867' does not depend on any axioms
+'Ratio.row868' does not depend on any axioms
+'Ratio.row869' does not depend on any axioms
+'Ratio.row870' does not depend on any axioms
+'Ratio.row871' does not depend on any axioms
+'Ratio.row872' does not depend on any axioms
+'Ratio.row873' does not depend on any axioms
+'Ratio.row874' does not depend on any axioms
+'Ratio.row875' does not depend on any axioms
+'Ratio.row876' does not depend on any axioms
+'Ratio.row877' does not depend on any axioms
+'Ratio.row878' does not depend on any axioms
+'Ratio.row879' does not depend on any axioms
+'Ratio.row880' does not depend on any axioms
+'Ratio.row881' does not depend on any axioms
+'Ratio.row882' does not depend on any axioms
+'Ratio.row883' does not depend on any axioms
+'Ratio.row884' does not depend on any axioms
+'Ratio.row885' does not depend on any axioms
+'Ratio.row886' does not depend on any axioms
+'Ratio.row887' does not depend on any axioms
+'Ratio.row888' does not depend on any axioms
+'Ratio.row889' does not depend on any axioms
+'Ratio.row890' does not depend on any axioms
+'Ratio.row891' does not depend on any axioms
+'Ratio.row892' does not depend on any axioms
+'Ratio.row893' does not depend on any axioms
+'Ratio.row894' does not depend on any axioms
+'Ratio.row895' does not depend on any axioms
+'Ratio.row896' does not depend on any axioms
+'Ratio.row897' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row866._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row867._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row868._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row869._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row870._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row871._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row872._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row873._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row874._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row875._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row876._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row877._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row878._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row879._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row880._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row881._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row882._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row883._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row884._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row885._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row886._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row887._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row888._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row889._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row890._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row891._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row892._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row893._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row894._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row895._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row896._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows866.0.Ratio.row897._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows898 (65 declarations)
+'Ratio.group898' does not depend on any axioms
+'Ratio.row898' does not depend on any axioms
+'Ratio.row899' does not depend on any axioms
+'Ratio.row900' does not depend on any axioms
+'Ratio.row901' does not depend on any axioms
+'Ratio.row902' does not depend on any axioms
+'Ratio.row903' does not depend on any axioms
+'Ratio.row904' does not depend on any axioms
+'Ratio.row905' does not depend on any axioms
+'Ratio.row906' does not depend on any axioms
+'Ratio.row907' does not depend on any axioms
+'Ratio.row908' does not depend on any axioms
+'Ratio.row909' does not depend on any axioms
+'Ratio.row910' does not depend on any axioms
+'Ratio.row911' does not depend on any axioms
+'Ratio.row912' does not depend on any axioms
+'Ratio.row913' does not depend on any axioms
+'Ratio.row914' does not depend on any axioms
+'Ratio.row915' does not depend on any axioms
+'Ratio.row916' does not depend on any axioms
+'Ratio.row917' does not depend on any axioms
+'Ratio.row918' does not depend on any axioms
+'Ratio.row919' does not depend on any axioms
+'Ratio.row920' does not depend on any axioms
+'Ratio.row921' does not depend on any axioms
+'Ratio.row922' does not depend on any axioms
+'Ratio.row923' does not depend on any axioms
+'Ratio.row924' does not depend on any axioms
+'Ratio.row925' does not depend on any axioms
+'Ratio.row926' does not depend on any axioms
+'Ratio.row927' does not depend on any axioms
+'Ratio.row928' does not depend on any axioms
+'Ratio.row929' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row898._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row899._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row900._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row901._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row902._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row903._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row904._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row905._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row906._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row907._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row908._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row909._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row910._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row911._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row912._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row913._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row914._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row915._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row916._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row917._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row918._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row919._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row920._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row921._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row922._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row923._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row924._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row925._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row926._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row927._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row928._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows898.0.Ratio.row929._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows930 (65 declarations)
+'Ratio.group930' does not depend on any axioms
+'Ratio.row930' does not depend on any axioms
+'Ratio.row931' does not depend on any axioms
+'Ratio.row932' does not depend on any axioms
+'Ratio.row933' does not depend on any axioms
+'Ratio.row934' does not depend on any axioms
+'Ratio.row935' does not depend on any axioms
+'Ratio.row936' does not depend on any axioms
+'Ratio.row937' does not depend on any axioms
+'Ratio.row938' does not depend on any axioms
+'Ratio.row939' does not depend on any axioms
+'Ratio.row940' does not depend on any axioms
+'Ratio.row941' does not depend on any axioms
+'Ratio.row942' does not depend on any axioms
+'Ratio.row943' does not depend on any axioms
+'Ratio.row944' does not depend on any axioms
+'Ratio.row945' does not depend on any axioms
+'Ratio.row946' does not depend on any axioms
+'Ratio.row947' does not depend on any axioms
+'Ratio.row948' does not depend on any axioms
+'Ratio.row949' does not depend on any axioms
+'Ratio.row950' does not depend on any axioms
+'Ratio.row951' does not depend on any axioms
+'Ratio.row952' does not depend on any axioms
+'Ratio.row953' does not depend on any axioms
+'Ratio.row954' does not depend on any axioms
+'Ratio.row955' does not depend on any axioms
+'Ratio.row956' does not depend on any axioms
+'Ratio.row957' does not depend on any axioms
+'Ratio.row958' does not depend on any axioms
+'Ratio.row959' does not depend on any axioms
+'Ratio.row960' does not depend on any axioms
+'Ratio.row961' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row930._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row931._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row932._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row933._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row934._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row935._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row936._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row937._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row938._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row939._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row940._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row941._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row942._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row943._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row944._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row945._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row946._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row947._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row948._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row949._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row950._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row951._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row952._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row953._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row954._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row955._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row956._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row957._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row958._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row959._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row960._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows930.0.Ratio.row961._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows962 (65 declarations)
+'Ratio.group962' does not depend on any axioms
+'Ratio.row962' does not depend on any axioms
+'Ratio.row963' does not depend on any axioms
+'Ratio.row964' does not depend on any axioms
+'Ratio.row965' does not depend on any axioms
+'Ratio.row966' does not depend on any axioms
+'Ratio.row967' does not depend on any axioms
+'Ratio.row968' does not depend on any axioms
+'Ratio.row969' does not depend on any axioms
+'Ratio.row970' does not depend on any axioms
+'Ratio.row971' does not depend on any axioms
+'Ratio.row972' does not depend on any axioms
+'Ratio.row973' does not depend on any axioms
+'Ratio.row974' does not depend on any axioms
+'Ratio.row975' does not depend on any axioms
+'Ratio.row976' does not depend on any axioms
+'Ratio.row977' does not depend on any axioms
+'Ratio.row978' does not depend on any axioms
+'Ratio.row979' does not depend on any axioms
+'Ratio.row980' does not depend on any axioms
+'Ratio.row981' does not depend on any axioms
+'Ratio.row982' does not depend on any axioms
+'Ratio.row983' does not depend on any axioms
+'Ratio.row984' does not depend on any axioms
+'Ratio.row985' does not depend on any axioms
+'Ratio.row986' does not depend on any axioms
+'Ratio.row987' does not depend on any axioms
+'Ratio.row988' does not depend on any axioms
+'Ratio.row989' does not depend on any axioms
+'Ratio.row990' does not depend on any axioms
+'Ratio.row991' does not depend on any axioms
+'Ratio.row992' does not depend on any axioms
+'Ratio.row993' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row962._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row963._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row964._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row965._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row966._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row967._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row968._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row969._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row970._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row971._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row972._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row973._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row974._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row975._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row976._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row977._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row978._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row979._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row980._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row981._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row982._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row983._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row984._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row985._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row986._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row987._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row988._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row989._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row990._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row991._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row992._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows962.0.Ratio.row993._proof_1_1' does not depend on any axioms
+Checking Ratio.Rows994 (13 declarations)
+'Ratio.group994' does not depend on any axioms
+'Ratio.row994' does not depend on any axioms
+'Ratio.row995' does not depend on any axioms
+'Ratio.row996' does not depend on any axioms
+'Ratio.row997' does not depend on any axioms
+'Ratio.row998' does not depend on any axioms
+'Ratio.row999' does not depend on any axioms
+'_private.Ratio.Rows994.0.Ratio.row994._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows994.0.Ratio.row995._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows994.0.Ratio.row996._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows994.0.Ratio.row997._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows994.0.Ratio.row998._proof_1_1' does not depend on any axioms
+'_private.Ratio.Rows994.0.Ratio.row999._proof_1_1' does not depend on any axioms
+Checking Ratio.Schedule (10 declarations)
+'Ratio.delay_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.reciprocal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Ratio.Schedule.0.Ratio.round_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Ratio.Schedule.0.Ratio.sum_delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Ratio.Schedule.0.Ratio.delay_step._proof_1_1' depends on axioms: [propext, Quot.sound]
+'_private.Ratio.Schedule.0.Ratio.delay_step._proof_1_3' depends on axioms: [propext, Quot.sound]
+'_private.Ratio.Schedule.0.Ratio.delay_step._proof_1_4' depends on axioms: [propext, Quot.sound]
+'_private.Ratio.Schedule.0.Ratio.delay_step._proof_1_5' depends on axioms: [propext, Quot.sound]
+'_private.Ratio.Schedule.0.Ratio.delay_step._simp_1_2' depends on axioms: [propext]
+'_private.Ratio.Schedule.0.Ratio.sum_delay._proof_1_1' depends on axioms: [propext, Quot.sound]
+Checking Ratio.Sound (11 declarations)
+'Ratio.finite_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.run_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.check.eq_1' does not depend on any axioms
+'Ratio.history.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.run.eq_1' does not depend on any axioms
+'Ratio.run.eq_2' does not depend on any axioms
+'_private.Ratio.Sound.0.Ratio.run_sound._proof_1_3' depends on axioms: [propext, Quot.sound]
+'_private.Ratio.Sound.0.Ratio.sound._proof_1_2' depends on axioms: [propext, Quot.sound]
+'_private.Ratio.Sound.0.Ratio.sound._proof_1_3' depends on axioms: [propext, Quot.sound]
+'_private.Ratio.Sound.0.Ratio.sound._proof_1_5' depends on axioms: [propext, Quot.sound]
+Checking Ratio.Uniform (5 declarations)
+'Ratio.density_from_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.log_ratio_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ratio.uniform_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Ratio.Uniform.0.Ratio.uniform_test._proof_1_1' depends on axioms: [propext, Quot.sound]
+'_private.Ratio.Uniform.0.Ratio.uniform_test._proof_1_2' depends on axioms: [propext, Quot.sound]
+Checking Solution (7 declarations)
+'LonelyRunnerRatio.density_from_1000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LonelyRunnerRatio.density_from_10000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LonelyRunnerRatio.designated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LonelyRunnerRatio.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LonelyRunnerRatio.strict_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Solution.0.LonelyRunnerRatio.density_from_1000._proof_1_1' depends on axioms: [propext, Quot.sound]
+'_private.Solution.0.LonelyRunnerRatio.density_from_10000._proof_1_1' depends on axioms: [propext, Quot.sound]
+Checked 2212 declarations in 49 modules
+PASS (3.66s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Analytic
+PASS (2.61s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.AnalyticLog
+PASS (2.77s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.AnalyticPoly
+PASS (2.61s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Base
+PASS (2.41s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Bridge
+PASS (2.33s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Finite
+PASS (1.44s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.IntCheck
+PASS (1.22s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Intervals
+PASS (1.33s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Measure
+PASS (2.70s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.MeasureComponents
+PASS (2.49s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.MeasureIntervals
+PASS (2.87s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Packed
+PASS (2.22s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rounding
+PASS (2.30s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows002
+PASS (1.37s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows034
+PASS (1.46s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows066
+PASS (1.73s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows098
+PASS (1.85s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows130
+PASS (1.90s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows162
+PASS (1.97s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows194
+PASS (2.63s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows226
+PASS (2.55s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows258
+PASS (2.70s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows290
+PASS (2.93s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows322
+PASS (3.05s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows354
+PASS (3.81s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows386
+PASS (3.81s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows418
+PASS (4.41s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows450
+PASS (4.20s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows482
+PASS (4.68s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows514
+PASS (6.05s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows546
+PASS (6.83s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows578
+PASS (6.60s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows610
+PASS (6.39s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows642
+PASS (6.92s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows674
+PASS (7.54s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows706
+PASS (7.12s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows738
+PASS (8.07s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows770
+PASS (9.22s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows802
+PASS (10.22s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows834
+PASS (10.24s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows866
+PASS (10.74s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows898
+PASS (10.95s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows930
+PASS (10.40s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows962
+PASS (10.93s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Rows994
+PASS (3.64s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Schedule
+PASS (3.78s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Sound
+PASS (2.18s)
++ $LEAN_PREFIX/bin/leanchecker Ratio.Uniform
+PASS (2.81s)
++ $LEAN_PREFIX/bin/leanchecker Solution
+PASS (2.60s)
+PASS 49 individual kernel replays
+PASS all selected checks
+
+real	3m54.648s
+user	2m55.286s
+sys	0m58.170s
+exit status 0
+
+=== Independent log coverage checks ===
+PASS exact match of 50 Lean files and four build/Comparator files with the clean build copy.
+PASS clean build log records 49 rebuilt proof modules and no warnings.
+PASS every compiled proof module appears in the axiom report, every public theorem uses exactly the standard three axioms.
+Maximum lines 193
+Total lines 3032
+PASS all 49 proof modules have individual successful leanchecker results.
+
+=== Default lake comparator launch. Host mount point failure ===
+bwrap: Can't create file /root: Read-only file system
+error: Child exited with 1
+Resolving dependencies
+
+real	0m0.087s
+user	0m0.049s
+sys	0m0.037s
+exit status 1
+
+=== Default lake comparator inside an outer filesystem with mount points. Host network namespace failure ===
+Resolving dependencies
+Building Challenge
+bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted
+error: Child exited with 1
+
+real	0m1.112s
+user	0m0.003s
+sys	0m0.003s
+exit status 1
+
+A diagnostic attempt exporting only the five names separately omitted the
+builtin comparison constants and stopped with "Const not found in challenge
+'String.mk'". It was discarded. The final run below uses the complete
+built-in target list and does not import pre-generated exports.
+
+Local Comparator launch details
+The outer environment inherited the host network restrictions.
+It exposed the project and toolchain read-only except for the project cache.
+The built-in Lake sandbox and its trust guarantee were disabled.
+The two warning categories below are intentional. The outer wrapper is a
+local accommodation for this host. It is not the default CI command.
+
+=== Local wrapper used for the successful run. ROOT and the toolchain PATH were set by env.sh ===
+#!/bin/bash
+set -eu
+source env.sh
+# Separate mount and PID namespaces. The host blocks nested loopback setup.
+exec bwrap --unshare-pid --die-with-parent --new-session --ro-bind /usr /usr --ro-bind /etc /etc \
+  --symlink usr/bin /bin --symlink usr/lib /lib --symlink usr/lib64 /lib64 \
+  --tmpfs /tmp --dir /root --dir /home/agent --dir /run/user --dev /dev --proc /proc \
+  --ro-bind "$ROOT/toolchain" "$ROOT/toolchain" --ro-bind "$PWD" "$PWD" --bind "$PWD/.lake" "$PWD/.lake" \
+  --clearenv --setenv PATH "$ROOT/toolchain/bin:/usr/bin:/bin" --setenv HOME /home/agent \
+  --setenv LEAN_NUM_THREADS 2 --chdir "$PWD" -- lake comparator --inadvisably-no-sandbox
+
+=== Timed full Comparator result in that outer environment ===
+WARNING: Sandbox disabled, this run is not trustworthy.
+Resolving dependencies
+Building Challenge
+⚠ [5250/5252] Replayed Challenge
+warning: Challenge.lean:11:8: declaration uses `sorry`
+warning: Challenge.lean:19:8: declaration uses `sorry`
+warning: Challenge.lean:26:8: declaration uses `sorry`
+warning: Challenge.lean:34:8: declaration uses `sorry`
+warning: Challenge.lean:42:8: declaration uses `sorry`
+Build completed successfully (5252 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, LonelyRunnerRatio.strict_density, LonelyRunnerRatio.shifted, LonelyRunnerRatio.density_from_1000, LonelyRunnerRatio.density_from_10000, LonelyRunnerRatio.designated, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Build completed successfully (5552 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, LonelyRunnerRatio.strict_density, LonelyRunnerRatio.shifted, LonelyRunnerRatio.density_from_1000, LonelyRunnerRatio.density_from_10000, LonelyRunnerRatio.designated, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+
+real	5m16.762s
+user	0m0.007s
+sys	0m0.000s
+exit status 0

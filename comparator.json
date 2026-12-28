@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "LonelyRunnerRatio.strict_density",
+    "LonelyRunnerRatio.shifted",
+    "LonelyRunnerRatio.density_from_1000",
+    "LonelyRunnerRatio.density_from_10000",
+    "LonelyRunnerRatio.designated"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

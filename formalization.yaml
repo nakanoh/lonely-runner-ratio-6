@@ -1,0 +1,98 @@
+version: v0.4
+schema_version: "0.4"
+
+project:
+  name: "A uniform exponent of 6 for the shifted lacunary lonely runner problem"
+  description: >-
+    For k positive real relative speeds and arbitrary real shifts, adjacent
+    ratios at least (k+1)^(6/(k+1)) suffice for separation at least 1/(k+1).
+    Strict separation has positive lower density for k at least 2.
+    Includes two explicit logarithmic bounds and a designated-runner formulation.
+  license: "Apache-2.0"
+  authors:
+    - "Hirofumi Nakano"
+  responsible_maintainers:
+    - "Hirofumi Nakano"
+
+classification:
+  arxiv:
+    - "math.NT"
+  msc2020:
+    - "11J71"
+    - "11J25"
+
+sources:
+  - title: "A uniform exponent 6 for shifted lacunary speeds"
+    type: "other"
+    location: "audit/lonely_runner/all_k.md"
+    relationship: "formalizes"
+  - title: "Explicit log-lacunary bounds for the lonely runner problem"
+    type: "other"
+    location: "audit/lonely_runner/proof.md"
+    relationship: "adapts"
+    note: "The two cutoffs at 1000 and 10000. The supplementary third row is outside the formal claim."
+  - title: "Lonely runner conjecture"
+    authors:
+      - "The Formal Conjectures Authors"
+    type: "other"
+    location: "https://github.com/google-deepmind/formal-conjectures/blob/d3dbc6f0a6e87ee69238d653b045db30ca5a6c63/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean"
+    relationship: "background"
+    note: "Defines the target metric and the designated-runner predicate."
+  - title: "TruthMines, shifted and lacunary lonely runner bounds"
+    authors:
+      - "TruthMines contributors"
+    type: "other"
+    location: "https://github.com/tomato414941/truth-mines/pull/292"
+    relationship: "background"
+    note: "Earlier uniform exponent 37/5 and the degree-five delay method."
+
+automation:
+  methods:
+    - method: "agent"
+      framework: "OpenAI Codex"
+      models:
+        - "GPT-6"
+
+review:
+  status: "AI-assisted formalization checked locally with Lean 4.36.0. No external review claimed."
+
+verification:
+  scope: >-
+    All five declarations in Solution, including the shifted result for every
+    k at least 1, positive lower density for k at least 2, the two logarithmic
+    criteria and the conditional conclusion for one designated runner.
+    The finite certificate covers k from 2 through 999. The standalone Challenge
+    contains only statement stubs and is outside the solution import graph.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Quot.sound"
+    - "Classical.choice"
+
+declarations:
+  - lean: "LonelyRunnerRatio.strict_density"
+    module: "Solution"
+    status: "proved"
+    note: "Strict separation on a positive fraction of sufficiently long windows."
+  - lean: "LonelyRunnerRatio.shifted"
+    module: "Solution"
+    status: "proved"
+    note: "Positive time for every k at least 1 and arbitrary initial phases."
+  - lean: "LonelyRunnerRatio.density_from_1000"
+    module: "Solution"
+    status: "proved"
+    note: "Explicit logarithmic ratio with additive constant 7."
+  - lean: "LonelyRunnerRatio.density_from_10000"
+    module: "Solution"
+    status: "proved"
+    note: "Explicit logarithmic ratio with additive constant 6."
+  - lean: "LonelyRunnerRatio.designated"
+    module: "Solution"
+    status: "proved"
+    note: "Conditional designated-runner specialization in the Formal Conjectures metric."
+
+acknowledgements: >-
+  The Batch 9 proof notes and certificate were produced with AI assistance.
+  The earlier degree-five delay method and uniform 37/5 comparison are
+  credited in the README. Lean and Mathlib provide the proof infrastructure.
